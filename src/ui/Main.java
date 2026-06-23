@@ -27,5 +27,8 @@ public class Main {
                 System.out.println(tour);
             }
         }
+
+        // Buscador
+        gestor.buscarPorTipo(tours, "Lacustre");
     }
 }

@@ -6,10 +6,13 @@ public class Tour {
     private String tipo;
     private int precio;
 
-    public Tour(String nombre, String tipo, int precio) {
+    private Proveedor proveedor;
+
+    public Tour(String nombre, String tipo, int precio, Proveedor proveedor) {
         this.nombre = nombre;
         this.tipo = tipo;
         this.precio = precio;
+        this.proveedor = proveedor;
     }
 
     public String getNombre() {
@@ -42,6 +45,7 @@ public class Tour {
                 "nombre='" + nombre + '\'' +
                 ", tipo='" + tipo + '\'' +
                 ", precio=" + precio +
+                ", proveedor=" + proveedor +
                 '}';
     }
 }

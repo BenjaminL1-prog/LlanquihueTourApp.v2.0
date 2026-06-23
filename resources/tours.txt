@@ -1,5 +1,6 @@
-Ruta Gastronomica;Gastronomico;35000
-Paseo Lago Llanquihue;Lacustre;25000
-Tour Frutillar;Cultural;18000
-Excursion Volcan Osorno;Aventura;45000
-Tour Puerto Varas;Cultural;22000
+Ruta Lago Llanquihue;Lacustre;25000
+City Tour Puerto Varas;Cultural;18000
+Excursion Volcan Osorno;Aventura;35000
+Ruta Gastronómica;Gastronomico;22000
+Paseo Frutillar;Cultural;15000
+Navegacion Lago Todos Los Santos;Lacustre;28000
